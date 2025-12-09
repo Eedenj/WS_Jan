@@ -1,0 +1,41 @@
+import shutil
+import time
+x=1
+teller = 1
+print (teller)
+while(1==1):
+    print (teller)
+    shutil.copyfile("n_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("nno_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("no_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("ono_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("o_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("ozo_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("zo_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("zzo_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("z_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("zzw_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("zw_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("wzw_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("w_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("wnw_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("nw_windroos.png", "windroos.png")
+    time.sleep(3)
+    shutil.copyfile("nnw_windroos.png", "windroos.png")
+    time.sleep(3)
+    teller=teller+1
+

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=Rocview
+Comment=Rocrail - Innovative Model Railroad Control System
+Path=/home/jan/Documenten/RocRail
+Exec=env GDK_BACKEND=x11 /home/jan/Documenten/RocRail/bin/rocview -sp /home/jan/Documenten/RocRail/bin -dp /home/jan/Documenten/RocRail/demo
+Icon=/home/jan/Documenten/RocRail/rocrail.png
+Terminal=false
+Type=Application
+Categories=Application;
